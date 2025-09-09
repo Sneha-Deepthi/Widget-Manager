@@ -1,24 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+// App.js
+import React from "react";
+import Dashboard from "./components/Dashboard";
+import { Container, Typography } from "@mui/material";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Container maxWidth="xl" sx={{ padding: 3 }}>
+      <Typography 
+        variant="h4" 
+        gutterBottom 
+        fontWeight="bold"
+        sx={{
+          fontFamily: 'Poppins, sans-serif',
+        }}
+      >
+        CNAPP Dashboard
+      </Typography>
+      <Dashboard />
+    </Container>
   );
 }
 
